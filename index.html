@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dine Vadodara | Best City Eats</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">Dine<span>Vadodara</span></a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#explore-section">Explore</a>
+            <a href="mailto:info@dinevadodara.com">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Discover the Best Food in Vadodara</h1>
+            <p>From traditional Thalis to modern fine dining</p>
+            <div class="search-box">
+                <input type="text" id="restaurantSearch" placeholder="Search for 'Thali', 'Pizza', 'Ghee Roast'...">
+                <button onclick="filterRestaurants()">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2 id="explore-section" class="section-title">Handpicked Restaurants</h2>
+        
+        <div class="restaurant-grid" id="restaurantGrid">
+            <a href="mandap.html" class="card" id="mandap">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?q=80&w=600&auto=format&fit=crop" alt="Mandap - Thali">
+                    <span class="rating-badge">⭐ 4.6</span>
+                </div>
+                <div class="card-content">
+                    <h3>Mandap Restaurant</h3>
+                    <p class="desc">The most authentic Gujarati Thali experience in Alkapuri.</p>
+                    <p class="price-tag">Avg: ₹600 for two</p>
+                </div>
+            </a>
+
+            <a href="22nd-parallel.html" class="card" id="22parallel">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=600&auto=format&fit=crop" alt="22nd Parallel - Dosa">
+                    <span class="rating-badge">⭐ 4.5</span>
+                </div>
+                <div class="card-content">
+                    <h3>22nd Parallel</h3>
+                    <p class="desc">South Indian soul food. Best Filter Coffee in the city.</p>
+                    <p class="price-tag">Avg: ₹400 for two</p>
+                </div>
+            </a>
+
+            <a href="bbq-nation.html" class="card" id="bbq">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop" alt="BBQ Nation - Grill">
+                    <span class="rating-badge">⭐ 4.4</span>
+                </div>
+                <div class="card-content">
+                    <h3>Barbeque Nation</h3>
+                    <p class="desc">Unlimited grills and desserts. Perfect for celebrations.</p>
+                    <p class="price-tag">Avg: ₹1800 for two</p>
+                </div>
+            </a>
+
+            <a href="bayleaf.html" class="card" id="bayleaf">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1598511757337-fe2cafc31ba0?q=80&w=600&auto=format&fit=crop" alt="Bayleaf - Pasta">
+                    <span class="rating-badge">⭐ 4.3</span>
+                </div>
+                <div class="card-content">
+                    <h3>Bayleaf Restaurant</h3>
+                    <p class="desc">Sophisticated multi-cuisine dining with a calm vibe.</p>
+                    <p class="price-tag">Avg: ₹1200 for two</p>
+                </div>
+            </a>
+
+            <a href="kansar.html" class="card" id="kansar">
+                <div class="card-img-container">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=600&auto=format&fit=crop" alt="Kansar - Thali">
+                    <span class="rating-badge">⭐ 4.2</span>
+                </div>
+                <div class="card-content">
+                    <h3>Kansar Thali</h3>
+                    <p class="desc">Tradition on a plate. Unlimited Gujarati hospitality.</p>
+                    <p class="price-tag">Avg: ₹700 for two</p>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dine Vadodara Project. Built with love for food.</p>
+    </footer>
+
+    <script>
+        function filterRestaurants() {
+            const input = document.getElementById('restaurantSearch');
+            const filter = input.value.toUpperCase();
+            const grid = document.getElementById('restaurantGrid');
+            const cards = grid.getElementsByClassName('card');
+
+            // Loop through all cards
+            for (let i = 0; i < cards.length; i++) {
+                const card = cards[i];
+                // Get the text from h3 (name) and p.desc (description)
+                const name = card.querySelector('h3').innerText;
+                const desc = card.querySelector('.desc').innerText;
+                const textContent = (name + " " + desc).toUpperCase();
+
+                if (textContent.indexOf(filter) > -1) {
+                    card.style.display = ""; // Show card
+                } else {
+                    card.style.display = "none"; // Hide card
+                }
+            }
+        }
+
+        // Add event listener to search input for typing
+        document.getElementById('restaurantSearch').addEventListener('keyup', filterRestaurants);
+    </script>
+
+</body>
+</html>

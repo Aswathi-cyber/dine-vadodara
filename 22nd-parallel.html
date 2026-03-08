@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22nd Parallel | South Indian Soul Food</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Specific Styles for Detail Page */
+        .detail-header { margin-top: 2rem; }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 15px;
+            margin-bottom: 2rem;
+        }
+        .gallery-grid img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        .main-img { height: 615px !important; }
+
+        .info-section {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 40px;
+            margin-bottom: 3rem;
+        }
+        .menu-card, .contact-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px dashed #ddd;
+        }
+        .price { font-weight: 700; color: var(--primary); }
+        
+        .map-box {
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid, .info-section { grid-template-columns: 1fr; }
+            .main-img { height: 300px !important; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">Dine<span>Vadodara</span></a>
+        <div class="nav-links">
+            <a href="index.html">← Back to Explore</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="detail-header">
+            <h1>22nd Parallel</h1>
+            <p style="color: var(--grey); margin-bottom: 1rem;">📍 First Floor, Tapan Building, Jetalpur Road, Vadodara</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800" class="main-img" alt="Main Dosa">
+            <div style="display: grid; gap: 15px;">
+                <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=400" alt="South Indian Platter">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400" alt="Filter Coffee">
+            </div>
+        </div>
+
+        <div class="info-section">
+            <div class="menu-card">
+                <h3 style="margin-bottom: 1.5rem;">Popular / Special Foods</h3>
+                <div class="menu-item">
+                    <span>Ghee Roast Masala Dosa</span>
+                    <span class="price">₹210</span>
+                </div>
+                <div class="menu-item">
+                    <span>Authentic Filter Coffee</span>
+                    <span class="price">₹90</span>
+                </div>
+                <div class="menu-item">
+                    <span>Appam with Vegetable Stew</span>
+                    <span class="price">₹280</span>
+                </div>
+                <div class="menu-item">
+                    <span>Malabari Parotta w/ Kurma</span>
+                    <span class="price">₹260</span>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h3 style="margin-bottom: 1rem;">Quick Details</h3>
+                <p><strong>Rating:</strong> ⭐ 4.4 / 5.0</p>
+                <p><strong>Contact:</strong> +91 63537 29092</p>
+                <p><strong>Opening Hours:</strong> 8:00 AM - 4:15 PM, 5:30 PM - 10:45 PM</p>
+                <p><strong>Cuisine:</strong> Authentic South Indian</p>
+                <hr style="margin: 1.5rem 0; opacity: 0.1;">
+                <button style="width: 100%; background: var(--primary); color: white; border: none; padding: 12px; border-radius: 10px; font-weight: 600; cursor: pointer;">Book a Table</button>
+            </div>
+        </div>
+
+        <h3>Find us on Google Maps</h3>
+<div class="map-box">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.012526435304!2d73.1672336!3d22.3153355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc8a52f19a159%3A0xf2ba9a549aa1ee70!2s22nd%20Parallel!5e0!3m2!1sen!2sin!4v1700000000000" 
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+    </iframe>
+</div>
+    </div>
+
+    <footer>
+        <p>© 2026 Dine Vadodara Project</p>
+    </footer>
+
+</body>
+</html>
